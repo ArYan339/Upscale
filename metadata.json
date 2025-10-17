@@ -1,0 +1,5 @@
+{
+  "name": "AI Photo Enhancer",
+  "description": "An application that uses AI to upscale and enhance photos to 2K, 4K, 8K, and high quality resolutions, providing a side-by-side comparison and download functionality.",
+  "requestFramePermissions": []
+}
